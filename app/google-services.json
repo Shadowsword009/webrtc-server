@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "15363374074",
+    "project_id": "chisx-d079a",
+    "storage_bucket": "chisx-d079a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15363374074:android:8eb74c1786bf7c8d868243",
+        "android_client_info": {
+          "package_name": "com.example.chisx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpRjuh-A3vTwCIxyFhZagkeFog0kHHaQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
